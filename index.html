@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POLAR academia | Reforzamiento de Matemáticas y Cálculo</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        polar: {
+                            dark: '#0a192f',    // Fondo principal
+                            navy: '#112240',    // Fondo secundario
+                            accent: '#facc15',  // Amarillo
+                            alert: '#ef4444',   // Rojo
+                            light: '#e6f1ff'    // Texto claro
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                        heading: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { font-family: 'Montserrat', sans-serif; }
+        h1, h2, h3 { font-family: 'Poppins', sans-serif; }
+        .glass-card {
+            background: rgba(17, 34, 64, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at top right, #1d4ed8 0%, #0a192f 50%);
+        }
+    </style>
+</head>
+<body class="bg-polar-dark text-white selection:bg-polar-accent selection:text-polar-dark">
+
+    <nav class="fixed w-full z-50 bg-polar-dark/90 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center gap-2">
+                    <img src="img/oso1.png" alt="Logo Polar" class="w-12 h-12 object-contain hover:scale-110 transition cursor-pointer">
+                    <span class="text-xl font-extrabold tracking-tighter italic">POLAR <span class="text-polar-accent">academia</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8 text-sm font-semibold uppercase tracking-wider">
+                    <a href="#inicio" class="hover:text-polar-accent transition">Inicio</a>
+                    <a href="#servicios" class="hover:text-polar-accent transition">Servicios</a>
+                    <a href="#nosotros" class="hover:text-polar-accent transition">Sobre mí</a>
+                    <a href="#precios" class="hover:text-polar-accent transition">Precios</a>
+                </div>
+                <a href="https://wa.me/51932202395?text=Hola%20Jose%20Luis%2C%20quisiera%20informaci%C3%B3n%20sobre%20las%20clases%20de%20POLAR%20academia" class="bg-polar-alert hover:bg-red-600 px-5 py-2 rounded-full font-bold text-sm transition transform hover:scale-105 shadow-lg shadow-red-500/30">
+                    ¡Inscríbete Ya!
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="inicio" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden hero-gradient">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                
+                <div>
+                    <span class="inline-block py-1 px-4 rounded-full bg-polar-accent/20 text-polar-accent text-sm font-bold mb-4 border border-polar-accent/30">
+                        📍 Congata & Virtual
+                    </span>
+                    <h1 class="text-5xl lg:text-7xl font-extrabold leading-tight mb-6">
+                        Tu éxito académico, <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-polar-accent">¡es mi misión!</span>
+                    </h1>
+                    <p class="text-lg text-gray-300 mb-8 max-w-lg">
+                        Enseñanza personalizada de estudiante a estudiante. Olvida la memoria mecánica; aquí aprendes la <span class="text-white font-semibold italic">lógica</span> detrás de cada problema de matemáticas, física y química.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="https://wa.me/51932202395?text=Hola%20Jose%20Luis%2C%20quisiera%20informaci%C3%B3n%20sobre%20las%20clases%20de%20POLAR%20academia" class="bg-polar-accent text-polar-dark px-8 py-4 rounded-xl font-bold text-lg flex items-center justify-center gap-2 hover:bg-yellow-500 transition shadow-lg shadow-polar-accent/20">
+                            <i class="fa-brands fa-whatsapp text-2xl"></i> Chatea conmigo
+                        </a>
+                        <div class="flex items-center gap-3 px-4 py-2 bg-white/5 rounded-xl border border-white/10">
+                            <span class="text-2xl font-bold">S/ 5.00</span>
+                            <span class="text-xs text-gray-400 leading-tight uppercase font-semibold">Costo por <br>hora</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="relative z-10 rounded-2xl overflow-hidden border-4 border-white/10 shadow-2xl transform hover:scale-[1.02] transition duration-500">
+                        <img src="img/_DSC9989.png" alt="Jose Luis Polar - Tutor" class="w-full h-auto grayscale-[20%] hover:grayscale-0 transition duration-500">
+                        
+                        <div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-polar-dark to-transparent">
+                            <p class="font-bold text-xl uppercase tracking-widest">Jose Luis Polar</p>
+                            <p class="text-polar-accent text-sm">Estudiante Ing. Minas UNSA</p>
+                        </div>
+                    </div>
+                    <div class="absolute -top-6 -right-6 w-32 h-32 bg-polar-alert rounded-full blur-3xl opacity-20"></div>
+                    <div class="absolute -bottom-6 -left-6 w-32 h-32 bg-blue-600 rounded-full blur-3xl opacity-30"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="py-24 bg-polar-navy/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">¿En qué te ayudo?</h2>
+                <div class="w-20 h-1.5 bg-polar-accent mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass-card p-8 rounded-3xl hover:-translate-y-2 transition duration-300 group">
+                    <div class="w-14 h-14 bg-blue-500/20 text-blue-400 rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:bg-blue-500 group-hover:text-white transition">
+                        <i class="fa-solid fa-school"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Escolar / Secundaria</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Reforzamiento integral en Álgebra, Geometría, Trigonometría, Física y Química. Preparación para exámenes bimestrales.</p>
+                </div>
+                <div class="glass-card p-8 rounded-3xl border-t-4 border-t-polar-accent hover:-translate-y-2 transition duration-300 group">
+                    <div class="w-14 h-14 bg-polar-accent/20 text-polar-accent rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:bg-polar-accent group-hover:text-polar-dark transition">
+                        <i class="fa-solid fa-building-columns"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Pre-U & Universidad</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Cálculo I, II, III y Precálculo. Métodos directos aplicados a la ingeniería. Nivel CEPRUNSA y Ordinario.</p>
+                </div>
+                <div class="glass-card p-8 rounded-3xl hover:-translate-y-2 transition duration-300 group">
+                    <div class="w-14 h-14 bg-polar-alert/20 text-polar-alert rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:bg-polar-alert group-hover:text-white transition">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Modalidad Virtual</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Clases vía Google Meet con pizarra digital interactiva. Grabación de sesiones opcional para tu repaso.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-2">Galería "En Acción"</h2>
+                    <p class="text-gray-400 italic">Clases dinámicas y grupos de estudio.</p>
+                </div>
+                <div class="h-px flex-1 bg-white/10 hidden md:block mb-4 mx-8"></div>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="aspect-square bg-polar-navy rounded-2xl overflow-hidden group relative">
+                    <img src="img/_DSC0002.png" alt="Explicación personalizada" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition duration-500 scale-100 group-hover:scale-110">
+                </div>
+                <div class="aspect-square bg-polar-navy rounded-2xl overflow-hidden group relative">
+                    <img src="img/_DSC0003.png" alt="Participación en clase" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition duration-500 scale-100 group-hover:scale-110">
+                </div>
+                <div class="aspect-square bg-polar-navy rounded-2xl overflow-hidden group relative">
+                    <img src="img/_DSC0017.png" alt="Resolución en pizarra" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition duration-500 scale-100 group-hover:scale-110">
+                </div>
+                <div class="aspect-square bg-polar-navy rounded-2xl overflow-hidden group relative">
+                    <img src="img/_DSC0026.png" alt="Grupo de estudio" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition duration-500 scale-100 group-hover:scale-110">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="nosotros" class="py-24 bg-polar-navy/50">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="w-48 h-48 rounded-full border-4 border-polar-accent p-2 shrink-0 shadow-xl shadow-polar-accent/10">
+                    <img src="img/foto%20perfil.png" alt="Jose Luis Polar" class="w-full h-full object-cover rounded-full bg-white">
+                </div>
+                
+                <div>
+                    <h2 class="text-3xl font-bold mb-4 uppercase tracking-tighter">¿Quién soy?</h2>
+                    <p class="text-xl text-polar-accent font-semibold mb-4 italic">"Entiendo tus dudas porque yo también estuve ahí."</p>
+                    <p class="text-gray-300 leading-relaxed mb-6">
+                        Soy <span class="text-white font-bold underline decoration-polar-alert underline-offset-4 text-lg">Jose Luis Polar</span>, estudiante de <span class="text-white">Ingeniería de Minas en la UNSA</span>. <br><br>
+                        Mi pasión por las ciencias exactas me llevó a crear este espacio para ayudar a estudiantes a perder el miedo a los números. Mi enfoque no es que memorices fórmulas, sino que entiendas el origen de cada paso usando la lógica.
+                    </p>
+                    
+                    <div class="flex gap-4">
+                        <div class="text-center bg-white/5 p-3 rounded-lg border border-white/10 flex-1">
+                            <span class="block text-2xl font-bold text-polar-accent">100%</span>
+                            <span class="text-[10px] text-gray-400 uppercase tracking-widest">Compromiso</span>
+                        </div>
+                        <div class="text-center bg-white/5 p-3 rounded-lg border border-white/10 flex-1">
+                            <span class="block text-2xl font-bold text-polar-accent">UNSA</span>
+                            <span class="text-[10px] text-gray-400 uppercase tracking-widest">Nivel Académico</span>
+                        </div>
+                        <div class="text-center bg-white/5 p-3 rounded-lg border border-white/10 flex-1">
+                            <span class="block text-2xl font-bold text-polar-accent">Virtual</span>
+                            <span class="text-[10px] text-gray-400 uppercase tracking-widest">& Presencial</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="precios" class="py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto glass-card rounded-[2rem] overflow-hidden shadow-2xl relative border-2 border-polar-accent/20">
+                <div class="bg-polar-accent py-4 text-polar-dark text-center font-bold uppercase tracking-widest text-sm">
+                    Oferta de Lanzamiento
+                </div>
+                <div class="p-8 md:p-12 text-center">
+                    <h2 class="text-3xl md:text-4xl font-extrabold mb-6">Inversión por tu futuro</h2>
+                    <div class="flex items-center justify-center mb-8 bg-white/5 inline-block px-8 py-4 rounded-2xl mx-auto">
+                        <span class="text-2xl font-bold text-polar-accent mr-2">S/</span>
+                        <span class="text-6xl md:text-7xl font-black italic text-white">5.00</span>
+                        <span class="text-xl text-gray-400 ml-4 font-semibold italic">/ hora</span>
+                    </div>
+                    
+                    <div class="text-left max-w-sm mx-auto space-y-4 mb-10">
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-check-circle text-polar-accent"></i>
+                            <span class="text-gray-300">Clases personalizadas (1 a 1)</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-check-circle text-polar-accent"></i>
+                            <span class="text-gray-300">Material en PDF de regalo</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-check-circle text-polar-accent"></i>
+                            <span class="text-gray-300">Ayuda con tareas y prácticas</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-clock text-polar-alert"></i>
+                            <span class="text-white font-bold">Horarios Flexibles</span>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-polar-navy/50 border border-dashed border-white/20 p-4 rounded-xl mb-8">
+                        <p class="text-xs text-gray-400 uppercase tracking-widest font-bold mb-1">📍 Ubicación</p>
+                        <p class="text-md font-semibold">Arequipa (Congata) o Google Meet</p>
+                    </div>
+
+                    <a href="https://wa.me/51932202395?text=Hola%20Jose%20Luis%2C%20quisiera%20informaci%C3%B3n%20sobre%20las%20clases%20de%20POLAR%20academia" class="block w-full bg-white text-polar-dark py-4 rounded-xl font-black text-xl hover:bg-polar-accent transition shadow-xl transform hover:-translate-y-1">
+                        RESERVAR MI CLASE AHORA
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-polar-dark border-t border-white/10 py-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div class="flex justify-center items-center gap-3 mb-8">
+                <div class="flex items-center gap-2">
+                    <img src="img/oso1.png" alt="Logo Polar" class="w-8 h-8 object-contain">
+                    <span class="text-xl font-bold">POLAR academia</span>
+                </div>
+            </div>
+            <div class="flex justify-center gap-6 mb-8 text-2xl text-gray-400">
+                <a href="https://www.facebook.com/profile.php?id=61587316353268" target="_blank" class="hover:text-polar-accent transition"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com/polar.academia/" target="_blank" class="hover:text-polar-accent transition"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://wa.me/51932202395?text=Hola%20Jose%20Luis%2C%20quisiera%20informaci%C3%B3n%20sobre%20las%20clases%20de%20POLAR%20academia" class="hover:text-polar-accent transition"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+            <p class="text-gray-500 text-sm">© 2026 POLAR academia. Creado por Jose Luis Polar - Arequipa, Perú.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/51932202395?text=Hola%20Jose%20Luis%2C%20quisiera%20informaci%C3%B3n%20sobre%20las%20clases%20de%20POLAR%20academia" 
+       class="fixed bottom-6 right-6 z-50 bg-[#25D366] w-16 h-16 rounded-full flex items-center justify-center text-3xl text-white shadow-2xl hover:scale-110 transition active:scale-95 animate-bounce"
+       style="animation-duration: 2s;"
+       target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>
